@@ -1,0 +1,61 @@
+.quizcss{
+  display: flex;
+  justify-content: center;
+  margin: 230px auto 6px;
+}
+.mid{
+  background-color: white;
+  border-radius: 10px;
+  width: 290px;
+  padding-left: 20px;
+}
+.input{
+  background: white;  
+}
+.one{
+  margin-bottom: 15px;
+  background-color: aliceblue;
+  width: 230px;
+  margin-left: 15px;
+  cursor:pointer;
+  text-align: left;
+  border-color: rgb(21, 20, 20);
+  border-radius: 4px;
+
+}
+.two{
+  margin-bottom: 15px;
+  background-color: aliceblue;
+  width:230px;
+  margin-left: 15px;
+    cursor:pointer;
+    text-align: left;
+    border-color: rgb(21, 20, 20);
+     border-radius: 4px;
+    
+}
+.three{
+   margin-bottom: 15px;
+  background-color: aliceblue;
+  width:230px;
+  margin-left: 15px;
+    cursor:pointer;
+    text-align: left;
+    border-color: rgb(21, 20, 20);
+     border-radius: 4px;
+  
+}
+.move{
+  margin-left: 100px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  padding: 20px;
+  height: 20px;
+  padding-top: 2px;
+  color: azure;
+  background-color: rgb(64, 64, 148);
+}
+  body {
+  background-image: url("126431504-naruto-classic.png");
+}
+

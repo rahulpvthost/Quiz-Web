@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+   <link rel="stylesheet" href="score.css">
+</head>
+<body bgcolor="161E54">
+  <div class="quizcss">
+    <div class ="mid">
+      <h1>Score</h1>
+      <hr>
+      <p >Result: </p>
+      <div class="input">
+        <h1>Your Score: <span id="finalScore"></span></h1>
+       <!-- <button class="one" onclick="first()"> </button> -->
+       <!-- <button class="two" onclick="second()"></button>-->
+       <!-- <button class="three" onclick="third()"></button>-->
+      </div>
+      <!-- <button class="move" onclick="move()">next</button>-->
+   
+    </div>
+  </div>
+</body>
+<script >
+  const params =new URLSearchParams(window.location.search);
+  const score = params.get("score");
+  document.getElementById("finalScore").innerText=score;
+</script>
+</html>
